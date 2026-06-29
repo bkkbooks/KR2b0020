@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2b0020/krp/v1/juan/21
+seq: 21
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 綱目續麟彚覽題辭綱目雖繼春秋而作然未盡合春秋之㫖余輒引義增刪并為更定凡三千六百四十餘字義詳續麟辭載彚覽識者合觀之可也分注不能悉載惟嵗首年號君名諡號間為訂正計四百四十餘字秦晉隋並從分注不復大書姑據彚覽所載餘見續麟者不盡録後有好古者合全書整理循例增損亦易為力雖然春秋以制科取士幸得不廢綱目雖存往往束之高閣即分注尚未寓目況大書乎又況大書之褒貶是非不能無謬戾者乎余雖為續麟將求為綱目不可得安望其與春秋並垂哉雖然劉氏之書法尹氏之發眀汪氏徐氏之考異考證猶得與綱目並列則如續麟者後世或有取焉余非好為紛更然每覽一書凡心所未安不能不形諸筆墨姑以盡吾心而已道不終泯應有昭著之日直俟之耳卓氏識
+  hash: sha256:492f00e793d3df8df9cfc9e139ecaf52d7b291c98d487281ff7f04f7cffff496
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2b0020_WYG_021-1a, image: WYG0323/WYG0323-0439a.png}
+metadata:
+  title: 綱目續麟
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:24:39.096281'
+  juan_title: 彚覽題辭
+  source:
+    repository: kanripo
+    path: KR2b0020/KR2b0020_021.txt
+hash: sha256:19c914a80563171c5e842cfaed11baa8cd8178f51823da012568b239a9755b28
